@@ -277,3 +277,6 @@ Basic post-deploy checks:
 - `scripts/list-models.sh` returns model IDs with a valid virtual key
 - `scripts/test_virtual_key.sh` returns a successful response
 - `scripts/verify_public_reachability.sh` reports a passing result
+
+
+<!-- benign update to trigger CI -->
